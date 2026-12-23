@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" id="vp" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<title>IGA</title>
+<meta name="description" content="IGA, finanzas personales">
+<meta name="robots" content="noindex">
+<meta name="theme-color" id="color" content="#0f0f14">
+<meta name="format-detection" content="telephone=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="IGA">
+<link rel="manifest" href="iga.webmanifest">
+<link rel="apple-touch-icon" href="icono-180.png">
+<link rel="icon" type="image/png" href="icono-192.png">
+<link rel="stylesheet" href="iga.css">
+</head>
+<body data-modo="telefono" data-tema="oscuro">
+<div id="marco">
+  <aside id="lado" aria-label="Secciones"></aside>
+  <main id="principal">
+    <header id="barra"></header>
+    <div id="franja"></div>
+    <nav id="subtabs" aria-label="Apartados"></nav>
+    <div id="vista" tabindex="-1"></div>
+    <div id="selbar" hidden></div>
+  </main>
+  <nav id="abajo" aria-label="Secciones"></nav>
+</div>
+<button id="fab" hidden aria-label="Agregar"></button>
+<div id="portada"></div>
+<div id="capas"></div>
+<div id="aviso" role="status" aria-live="polite"></div>
+<div id="impresion" data-tema="claro" aria-hidden="true"></div>
+<script src="iga.js"></script>
+<script src="viejo.js"></script>
+</body>
+</html>
